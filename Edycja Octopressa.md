@@ -1,7 +1,3 @@
-Zielona Góra JUG
-================
-Kod oficjalnej strony internetowej i bloga: http://jug.zgora.pl/
-
 Jak włączyć się w tworzenie strony
 ----------------------------------
 Strona działa na <a href="http://octopress.org/">Octopressie</a>, co oznacza, że strony i wpisy tworzone są w markdownie, na podstawie którego generowany jest HTML.
