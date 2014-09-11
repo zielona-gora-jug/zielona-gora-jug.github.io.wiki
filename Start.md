@@ -3,4 +3,4 @@ Repozytorium zielona-gora-jug.github.io zawiera kod źródłowy strony zielonog�
 Aby dodać podstronę lub wpis na blogu, możliwe są dwie drogi:
 
 1. Prostsza - napisać tekst i przesłać go Magdzie
-2. Ciekawsza - sklonować repozytorium (strona stoi na Octopressie), dodać podstronę/wpis w markdownie i zrobić pull requesta - według 
+2. Ciekawsza - sklonować repozytorium (strona stoi na Octopressie), dodać podstronę/wpis w markdownie i zrobić pull requesta - według [instrukcji](https://github.com/zielona-gora-jug/zielona-gora-jug.github.io/wiki/Edycja-Octopressa)
