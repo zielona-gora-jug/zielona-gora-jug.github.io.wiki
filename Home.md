@@ -1,5 +1,5 @@
 # Instrukcja obsługi
-Repozytorium _zielona-gora-jug.github.io_ zawiera kod źródłowy strony zielonogórskiego JUGa (<http://jug.zgora.pl>). Zapraszamy do włączenia się w edycję!
+Repozytorium _zielona-gora-jug.github.io_ zawiera kod źródłowy [strony zielonogórskiego JUGa](http://jug.zgora.pl/). Zapraszamy do włączenia się w edycję!
 
 Aby dodać podstronę lub wpis na blogu, możliwe są dwie drogi:
 
