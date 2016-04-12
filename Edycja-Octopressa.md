@@ -11,3 +11,14 @@ Aby dodać nowy wpis lub inne zmiany na stronie, należy:
 5. Dokonać zmian w branchu source (http://octopress.org/docs/blogging/)
 6. Sprawdzić zmiany lokalnie (rake preview)
 7. Stworzyć pull requesta
+
+Deployowanie bloga (użytkownicy z właściwymi uprawnieniami):
+
+1. git clone https://github.com/zielona-gora-jug/zielona-gora-jug.github.io.git
+2. cd zielona-gora-jug.github.io
+3. git checkout source
+4. mkdir _deploy
+5. cd _deploy
+6. git init
+7. git remote add -t master -f origin https://github.com/zielona-gora-jug/zielona-gora-jug.github.io.git
+8. rake gen_deploy
